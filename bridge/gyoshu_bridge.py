@@ -257,8 +257,6 @@ def get_memory_usage() -> Dict[str, float]:
         try:
             import resource
 
-import utils.transport
-import utils.session
             usage = resource.getrusage(resource.RUSAGE_SELF)
             # maxrss is in KB on Linux, bytes on macOS
             rss_kb = usage.ru_maxrss
